@@ -1,8 +1,8 @@
 # CodeStale
 
-CodeStale is a small local-first macOS menu bar app that shows how long it has been since your code last changed.
+CodeStale is a small local-first macOS menu bar and Windows tray app that shows how long it has been since your code last changed.
 
-It watches the folders you choose and turns recent source-code activity into a simple menu bar signal:
+It watches the folders you choose and turns recent source-code activity into a simple status signal:
 
 - Green when code changed recently
 - Yellow when your warning time has passed
@@ -13,16 +13,17 @@ Built by **Usman Malik / Developmint**.
 
 ## Download
 
-Download the latest release:
-
-```text
-https://github.com/Usmanmalikweb/CodeStale/releases/latest/download/CodeStale.zip
-```
-
-Or open the release page:
+Download the latest release for your platform:
 
 ```text
 https://github.com/Usmanmalikweb/CodeStale/releases/latest
+```
+
+Direct downloads:
+
+```text
+macOS:   https://github.com/Usmanmalikweb/CodeStale/releases/latest/download/CodeStale.zip
+Windows: https://github.com/Usmanmalikweb/CodeStale/releases/latest/download/CodeStale-Windows-win-x64.zip
 ```
 
 ## Opening CodeStale on macOS
@@ -45,6 +46,16 @@ If macOS only shows `Move to Trash` or `Done`:
 
 Chrome may also warn that the download is suspicious because this is a new, uncommon macOS app download. Safari may be smoother for preview builds.
 
+## Opening CodeStale on Windows
+
+Download `CodeStale-Windows-win-x64.zip`, unzip it, and run:
+
+```text
+CodeStale-Windows-win-x64.exe
+```
+
+The Windows preview build is not code-signed yet. Microsoft Defender SmartScreen may warn because this is a new, uncommon app download.
+
 ## Features
 
 - Watches selected project folders for source-code changes
@@ -52,7 +63,7 @@ Chrome may also warn that the download is suspicious because this is a new, unco
 - Shows last changed file and editor when available
 - Supports folder-only tracking and selected-editor tracking
 - Includes pause and reset controls
-- Stores activity locally on your Mac
+- Stores activity locally on your computer
 - No account required
 
 ## Privacy
@@ -61,7 +72,7 @@ CodeStale is local-first. It watches filesystem events in folders you choose and
 
 ## Source Code
 
-CodeStale is currently distributed as a downloadable macOS app. The source code is not published in this repository.
+CodeStale is currently distributed as downloadable macOS and Windows apps. The source code is not published in this repository.
 
 ## Website
 

@@ -1,10 +1,17 @@
 # CodeStale 1.0
 
-Initial public preview build of CodeStale for macOS.
+Initial public preview build of CodeStale for macOS and Windows.
 
 ## Download
 
-Download `CodeStale.zip` from the release assets below, unzip it, and open `CodeStale.app`.
+Download the build for your platform from the release assets:
+
+- macOS: `CodeStale.zip`
+- Windows: `CodeStale-Windows-win-x64.zip`
+
+On macOS, unzip `CodeStale.zip` and open `CodeStale.app`.
+
+On Windows, unzip `CodeStale-Windows-win-x64.zip` and run `CodeStale-Windows-win-x64.exe`.
 
 ## macOS Security Note
 
@@ -22,9 +29,13 @@ If macOS only shows `Move to Trash` or `Done`:
 
 Chrome may also warn that the download is suspicious because this is a new, uncommon macOS app download. Safari may be smoother for preview builds.
 
+## Windows Security Note
+
+The Windows preview build is not code-signed yet. Microsoft Defender SmartScreen may warn because this is a new, uncommon app download.
+
 ## Highlights
 
-- Menu bar status for active, warning, stale, paused, and no-editor states
+- Menu bar/tray status for active, warning, stale, paused, and no-editor states
 - Custom warning and stale thresholds
 - Folder watching for source-code changes
 - Last changed file and editor metadata when available
